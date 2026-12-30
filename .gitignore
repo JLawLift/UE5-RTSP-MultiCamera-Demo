@@ -1,0 +1,11 @@
+# Local test bench runtime artifacts
+scripts/.state/
+*.exe
+*.dll
+*.zip
+*.mp4
+*.mkv
+*.webm
+*.log
+.DS_Store
+Thumbs.db
